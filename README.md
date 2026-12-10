@@ -7,15 +7,6 @@ Dotychczasowe projekty: React, HTML, CSS, JS
 
 ## 🚀 Projekty
 
-**⚙️ Flask CRUD w Angular**
-Aplikacja backendowa we Flasku z GET, POST, PUT, DELETE.  
-Aplikacja pozwala zarządzać użytkownikami. 
-
-**Tech:** Python, Flask, REST API, Angular, HTML, CSS  
-🌐 https://chimerical-begonia-7629e8.netlify.app/ 
-💻 https://github.com/KathidB/python  
-
----
 
 **🎯 Bet With Friends**  
 Interaktywna platforma do typowania wyników rozgrywek piłki nożnej z rankingiem użytkowników.  
